@@ -33,12 +33,12 @@ author_profile: true
 
 1. **Yuya Hikima**, Hiroshi Sawada, and Akinori Fujino.<br>
    [Guided Zeroth-Order Methods for Stochastic Non-convex Problems with Decision-Dependent Distributions](https://proceedings.mlr.press/v267/hikima25a.html).<br>
-   Proceedings of the 42nd International Conference on Machine Learning (**ICML 2025**), Proceedings of Machine Learning Research, vol. 267, pp. 23235–23260, 2025.
+   Proceedings of the 42nd International Conference on Machine Learning (**ICML 2025**), vol. 267, pp. 23235–23260, 2025.
    [[Code](https://github.com/Yuya-Hikima/ICML2025-Guided-Zeroth-Order-Methods/tree/main)]
 
 1. Hiroshi Sawada, Kazuo Aoyama, and **Yuya Hikima**.<br>
    [Natural Perturbations for Black-box Training of Neural Networks by Zeroth-Order Optimization](https://proceedings.mlr.press/v267/sawada25a.html).<br>
-   Proceedings of the 42nd International Conference on Machine Learning (**ICML 2025**), Proceedings of Machine Learning Research, vol. 267, pp. 53063–53079, 2025.
+   Proceedings of the 42nd International Conference on Machine Learning (**ICML 2025**), vol. 267, pp. 53063–53079, 2025.
 
 1. **Yuya Hikima** and Akiko Takeda.<br>
    [Zeroth-Order Methods for Nonconvex Stochastic Problems with Decision-Dependent Distributions](https://doi.org/10.1609/aaai.v39i16.33890).<br>
